@@ -15,7 +15,7 @@ h1{font-size:clamp(29px,5.3vw,70px);line-height:1.04;color:#ffde7f;text-shadow:0
 @media(max-width:650px){#app{padding:0}#theater{border-radius:0;max-height:none;aspect-ratio:9/16;min-height:100svh}video{object-fit:contain}#hud{top:18px}#choices{max-height:38%}.panel{padding:19px}#challenge h2{font-size:28px}.choice{min-width:65px;min-height:65px}.lead{font-size:16px}}
 @media(prefers-reduced-motion:reduce){video,.butterfly,.particle{animation:none;transition:none}}
 </style></head><body><main id="app"><section id="theater" aria-label="El Reino de los Deseos de Daniela">
-<video id="film" src="pelicula.mp4" preload="metadata" playsinline webkit-playsinline></video>
+<video id="film" src="https://github.com/noveriadlabs/reino-de-los-deseos-publico/releases/download/v1.0.0/pelicula.mp4" preload="metadata" playsinline webkit-playsinline></video>
 <div id="stars" aria-hidden="true"></div><header id="hud"><span class="subtitle">🦋 El Reino de los Deseos</span><span id="counter">✦ 0 / 6</span></header>
 <section class="panel" id="welcome"><div class="butterfly" aria-hidden="true">🦋</div><h1>El Reino de los Deseos</h1><p class="lead">Daniela, hoy comienza una aventura mágica. Lúa, la mariposa dorada, te acompañará a descubrir seis estrellas y una sorpresa de cumpleaños.</p><button class="primary" id="start">Entrar en el reino ✨</button><p id="error" role="alert"></p></section>
 <section class="panel" id="challenge" hidden><div class="butterfly" aria-hidden="true">🦋</div><h2 id="taskTitle"></h2><p class="lead" id="taskText"></p><div id="choices"></div><p id="msg" aria-live="polite"></p><button class="primary" id="continue" hidden>Seguir la aventura ✨</button></section>
